@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bloom &amp; Love — Магазин премиум класса</title>
+  <link rel="stylesheet" href="css/font.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="Bloom and Love — на главную">
+      <img src="./images/Лого.png" alt="" class="logo-icon">
+      <span class="logo-main">Bloom</span>
+      <span class="logo-sub">& Love</span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Основная навигация">
+      <a href="#about">О магазине</a>
+      <a href="#catalog">Каталог</a>
+      <a href="#collection">Подборка</a>
+      <a href="#works">Работы</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <button class="btn-primary header-btn" data-scroll="#contacts">Заказать букет</button>
+    <button class="nav-toggle" id="navToggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-content">
+      <div class="hero-badge">Магазин премиум класса</div>
+      <h1 class="hero-title">Пространство, где рождается стиль</h1>
+      <p class="hero-subtitle">Эксклюзивные авторские букеты, премиальные композиции из свежих цветов, роскошные подарочные наборы и флористический декор — всё для создания незабываемых моментов в одном месте.</p>
+      <div class="hero-actions">
+        <button class="btn-primary" data-scroll="#contacts">Заказать</button>
+        <button class="btn-outline" data-scroll="#catalog">
+          Смотреть каталог
+          <svg width="14" height="24" viewBox="0 0 14 24" fill="none" aria-hidden="true"><path d="M2 2L12 12L2 22" stroke="currentColor" stroke-width="2"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="hero-images">
+      <img class="hero-img-main" src="./images/c1.jpeg" alt="Авторский букет из свежих цветов">
+      <img class="hero-img-secondary" src="./images/c2.jpg" alt="Премиальная цветочная композиция">
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="about-container">
+    
+    <h2 class="section-title">О магазине</h2>
+    <p class="section-subtitle">Пространство для ваших эмоций</p>
+    
+    <p class="about-text">«Bloom &amp; Love» — это место, где встречаются высокая флористика и искренняя забота. Мы работаем с 2017 года и точно знаем, как подчеркнуть вашу индивидуальность и сделать любой момент особенным. Используем только свежие цветы премиум-сегмента и авторские материалы, чтобы каждый букет приносил настоящее удовольствие.</p>
+
+    <div class="about-content">
+      <div class="about-grid">
+        <img class="img-1" src="./images/с3.jpeg" alt="Букет в витрине">
+        <img class="img-2" src="./images/с6.jpeg" alt="Подарочный набор">
+        <img class="img-3" src="./images/с8.jpeg" alt="Букет в упаковке">
+        <img class="img-4" src="./images/с5.jpeg" alt="Свежие цветы">
+        <img class="img-5" src="./images/с4.jpeg" alt="Флористическая композиция">
+        <img class="img-6" src="./images/с7.jpeg" alt="Цветочная композиция">
+      </div>
+
+      <div class="features">
+        <h3 class="feature-main-title">Почему выбирают "Bloom &amp; Love"</h3>
+        
+        <div class="feature">
+          <div class="feature-icon"><img src="./images/c17.png" alt=""></div>
+          <p class="feature-text">Опыт с 2017 года — мы знаем всё о красоте и качестве цветов.</p>
+        </div>
+
+        <div class="feature">
+          <div class="feature-icon"><img src="./images/c18.png" alt=""></div>
+          <p class="feature-text">Только премиальные сорта — работаем с проверенными плантациями.</p>
+        </div>
+
+        <div class="feature">
+          <div class="feature-icon"><img src="./images/c19.png" alt=""></div>
+          <p class="feature-text">Индивидуальный подход — создаём букеты под ваш повод.</p>
+        </div>
+
+        <div class="feature">
+          <div class="feature-icon"><img src="./images/c20.png" alt=""></div>
+          <p class="feature-text">Свежесть и эстетика — идеальные цветы, стерильная чистота.</p>
+        </div>
+
+        <div class="feature">
+          <div class="feature-icon"><img src="./images/c21.png" alt=""></div>
+          <p class="feature-text">Всё в одном месте — от роскошного букета и открытки до подарочных наборов и декора.</p>
+        </div>
+
+      </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="catalog" id="catalog">
+  <div class="container">
+    <h2 class="section-title">Каталог</h2>
+    <div class="catalog-grid">
+      <div class="catalog-card">
+        <h3>Букеты</h3>
+        <ul>
+          <li><span>Под ленту</span><span>от 2 500 ₽</span></li>
+          <li><span>Авторские букеты</span><span>800 ₽</span></li>
+          <li><span>Монобукеты</span><span>от 1 200 ₽</span></li>
+          <li><span>Объёмная упаковка</span><span>от 1 800 ₽</span></li>
+        </ul>
+      </div>
+      <div class="catalog-card">
+        <h3>Дополнительно</h3>
+        <ul>
+          <li><span>Открытки и вазы</span><span>от 200 ₽</span></li>
+          <li><span>Доставка</span><span>Бесплатно</span></li>
+          <li><span>Свечи и декор</span><span>от 250 ₽</span></li>
+          <li><span>Шары и ленты</span><span>от 200 ₽</span></li>
+        </ul>
+      </div>
+      <div class="catalog-card">
+        <h3>Растения и горшечные</h3>
+        <ul>
+          <li><span>Горшечные цветы</span><span>от 950 ₽</span></li>
+          <li><span>Кашпо и подставки</span><span>от 800 ₽</span></li>
+          <li><span>Суккуленты и кактусы</span><span>от 550 ₽</span></li>
+          <li><span>Декоративно-лиственные</span><span>от 1 000 ₽</span></li>
+        </ul>
+      </div>
+      <div class="catalog-card">
+        <h3>Цветы поштучно</h3>
+        <ul>
+          <li><span>Розы</span><span>от 250 ₽</span></li>
+          <li><span>Хризантемы</span><span>от 200 ₽</span></li>
+          <li><span>Лилии</span><span>от 350 ₽</span></li>
+          <li><span>Пионы</span><span>от 450 ₽</span></li>
+        </ul>
+      </div>
+      <div class="catalog-card">
+        <h3>Розы</h3>
+        <ul>
+          <li><span>Розы в коробке</span><span>от 1 500 ₽</span></li>
+          <li><span>Розы кустовые</span><span>3 500 ₽</span></li>
+          <li><span>Розы 50–70 см (премиум)</span><span>от +800 ₽</span></li>
+          <li><span>Розы в шляпной коробке</span><span>от 2 800 ₽</span></li>
+        </ul>
+      </div>
+      <div class="catalog-card">
+        <h3>Композиции</h3>
+        <ul>
+          <li><span>В коробке</span><span>от 2 200 ₽</span></li>
+          <li><span>Свадебные композиции</span><span>от 7 000 ₽</span></li>
+          <li><span>В кашпо</span><span>от 4 000 ₽</span></li>
+          <li><span>В корзине</span><span>от 5 500 ₽</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="collection" id="collection">
+  <div class="container">
+    <h2 class="section-title">Подборка к Новому Году</h2>
+    <div class="collection-grid">
+      <div class="product-card">
+        <img src="./images/с9.jpeg" alt="Зимний пух — новогодний букет">
+        <div class="product-info"><h3>Зимний пух</h3><span class="product-price">8 700 ₽</span></div>
+      </div>
+      <div class="product-card">
+        <img src="./images/с10.jpeg" alt="Коробка счастья — новогодняя композиция">
+        <div class="product-info"><h3>Коробка счастья</h3><span class="product-price">10 500 ₽</span></div>
+      </div>
+      <div class="product-card">
+        <img src="./images/с11.jpeg" alt="Ель — новогодняя композиция">
+        <div class="product-info"><h3>Ель</h3><span class="product-price">4 300 ₽</span></div>
+      </div>
+      <div class="product-card">
+        <img src="./images/с12.jpeg" alt="Красная роза — букет">
+        <div class="product-info"><h3>Красная роза</h3><span class="product-price">4 500 ₽</span></div>
+      </div>
+      <div class="product-card">
+        <img src="./images/с13.jpeg" alt="Апельсиновая палочка — новогодний декор">
+        <div class="product-info"><h3>Апельсиновая палочка</h3><span class="product-price">4 900 ₽</span></div>
+      </div>
+      <div class="product-card">
+        <img src="./images/с14.jpeg" alt="Красная ель — новогодняя композиция">
+        <div class="product-info"><h3>Красная ель</h3><span class="product-price">7 000 ₽</span></div>
+      </div>
+      <div class="product-card">
+        <img src="./images/с15.jpeg" alt="Мандаринка счастья — новогодний набор">
+        <div class="product-info"><h3>Мандаринка счастья</h3><span class="product-price">5 500 ₽</span></div>
+      </div>
+      <div class="product-card">
+        <img src="./images/с16.jpeg" alt="Снежана — новогодний букет">
+        <div class="product-info"><h3>Снежана</h3><span class="product-price">15 000 ₽</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="works" id="works">
+  <div class="container">
+    <h2 class="section-title">Наши работы</h2>
+  <div class="works-grid">
+
+    <img src="./images/c22.jpg" alt="Работа флориста 1">
+    <img src="./images/c23.jpg" alt="Работа флориста 2">
+    <img src="./images/c24.jpg" alt="Работа флориста 3">
+    <img src="./images/c25.jpg" alt="Работа флориста 4">
+    <img src="./images/c26.jpg" alt="Работа флориста 5">
+    <img src="./images/c27.jpg" alt="Работа флориста 6">
+
+    <img src="./images/c28.jpg" alt="Работа флориста 7">
+    <img src="./images/c29.jpg" alt="Работа флориста 8">
+    <img src="./images/c30.jpg" alt="Работа флориста 9">
+    <img src="./images/c31.jpg" alt="Работа флориста 10">
+    <img src="./images/c32.jfif" alt="Работа флориста 11">
+  </div>
+
+</div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="container">
+    <h2 class="section-title">Наши отзывы</h2>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="review-head">
+          <div>
+            <h4>Власова Марина</h4>
+            <div class="review-stars" aria-label="Оценка 5 из 5">★★★★★</div>
+          </div>
+        </div>
+        <p class="review-text">Заказывала букет на годовщину — получилось настоящее произведение искусства! Свежие цветы, аккуратная упаковка, доставили вовремя.</p>
+      </div>
+      <div class="review-card">
+        <div class="review-head">
+          <div>
+            <h4>Вмазко Лиза</h4>
+            <div class="review-stars" aria-label="Оценка 5 из 5">★★★★★</div>
+          </div>
+        </div>
+        <p class="review-text">Очень довольна! Помогли подобрать композицию под бюджет и повод. Букет простоял больше недели и выглядел как новый.</p>
+      </div>
+      <div class="review-card">
+        <div class="review-head">
+          <div>
+            <h4>Баурсов Евгений</h4>
+            <div class="review-stars" aria-label="Оценка 5 из 5">★★★★★</div>
+          </div>
+        </div>
+        <p class="review-text">Заказывал цветы для мамы — она была в восторге! Внимательный персонал, красивая упаковка и приятный сюрприз в виде открытки.</p>
+      </div>
+      <div class="review-card">
+        <div class="review-head">
+          <div>
+            <h4>Орлова Евгения</h4>
+            <div class="review-stars" aria-label="Оценка 5 из 5">★★★★★</div>
+          </div>
+        </div>
+        <p class="review-text">Лучший цветочный в Краснодаре! Всегда свежие цветы и оригинальные авторские композиции. Теперь заказываю только здесь.</p>
+      </div>
+      <div class="review-card">
+        <div class="review-head">
+          <div>
+            <h4>Бражина Екатерина</h4>
+            <div class="review-stars" aria-label="Оценка 5 из 5">★★★★★</div>
+          </div>
+        </div>
+        <p class="review-text">Заказывала свадебные композиции — результат превзошёл ожидания! Всё продумано до мелочей, гости до сих пор вспоминают.</p>
+      </div>
+      <div class="review-card">
+        <div class="review-head">
+          <div>
+            <h4>Суворова Катя</h4>
+            <div class="review-stars" aria-label="Оценка 5 из 5">★★★★★</div>
+          </div>
+        </div>
+        <p class="review-text">Отличный сервис и очень красивые букеты. Помогли выбрать подарок за 15 минут, оформили доставку на нужное время.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="voting" id="voting">
+  <div class="container">
+    <h2 class="section-title">Голосуйте за новинки! 🌸</h2>
+    <p class="section-subtitle">Что бы вы хотели видеть в нашем магазине к следующему празднику?</p>
+
+    <div class="voting-grid" id="votingGrid"></div>
+
+    <div class="suggest-form">
+      <h3>Предложить свой вариант</h3>
+      <form id="suggestForm">
+        <input type="text" id="suggestInput" placeholder="Ваша идея..." required>
+        <button type="submit" class="btn-primary">Отправить на модерацию</button>
+      </form>
+      <p class="suggest-hint">Идея появится в голосовании после одобрения модератором.</p>
+
+      <div class="moderation" id="moderationBlock" hidden>
+        <div class="moderation__head">
+          <span>Панель модератора</span>
+          <span class="moderation__count" id="moderationCount">0</span>
+        </div>
+        <div class="moderation__list" id="moderationList"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contacts" id="contacts">
+  <div class="container">
+    <h2 class="section-title">Контакты</h2>
+    <div class="contacts-grid">
+      <div class="contacts-info">
+        <p class="small">г. Краснодар, ул. Московская, д. 67</p>
+        <p><a href="tel:+79896723628">+ 7 (989) 672 36 28</a></p>
+        <p class="small">@Bloom&amp;Love.mail.ru<br>@Bloom&amp;Love</p>
+        <button class="btn-primary" id="orderOnlineBtn">Заказать букет</button>
+      </div>
+      <div class="contacts-card">
+        <h3>График работы</h3>
+        <div class="contacts-row"><span>Понедельник – Пятница</span><span>09:00 – 21:00</span></div>
+        <div class="contacts-row"><span>Суббота – Воскресенье</span><span>Круглосуточно</span></div>
+        <div class="contacts-row"><span>Телефон для записи</span><span>+ 7 (989) 672 36 28</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <p>© 2026 Магазин цветов «Bloom&amp;Love»</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
